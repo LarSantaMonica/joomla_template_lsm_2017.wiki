@@ -1,0 +1,1 @@
+[Issues](https://github.com/LarSantaMonica/novo_layout_site-ng/issues) | [Página atual do Lar](http://www.larsantamonica.org.br) | [Página de desenvolvimento do novo Portal do Lar](http://dev.larsantamonica.org.br)
